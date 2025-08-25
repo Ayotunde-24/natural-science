@@ -1,0 +1,311 @@
+*{ 
+    box-sizing:border-box;
+    margin: auto;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+html{
+  scroll-behavior: inherit;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+  header{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 0%;
+    height: 15vh;
+    padding-left: 10px;
+    background: linear-gradient(white 99%,#ffc107 5% );
+    width: 100%;
+    position: fixed;
+    z-index: 900;  
+    color: #0A1172 ;
+    
+  }
+
+  header img {
+    max-height: 100px;
+    position: relative;
+    margin-left: 10px;
+    left: -10%;
+  }
+
+  i {
+    margin-right: 0.5rem;
+    color: var(--secondary-color);
+}
+  .nav a{
+      color: #0A1172 ;
+      margin-right: 110px;
+      font-weight: bold;
+      text-decoration: none;
+      padding-left: 10px;
+  }
+ a:not(:hover){
+   color:  #0A1172;
+  }
+  a:hover{
+  color:#ffc107;
+ } 
+ .nav::selection a{
+  color:#ffc107;
+ }
+ .nav-links li a {
+  color: var(--white);
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  transition: color 0.3s;
+  display: flex;
+  align-items: center;
+}
+
+.nav-links li a i {
+  margin-right: 0.5rem;
+}
+ 
+
+ 
+
+  main {
+    padding: 60px;
+    text-align: center;
+    background: url("images 2/IMG-20250118-WA0002.jpg") no-repeat center center/cover;
+    background-color: #0A1172;
+    background-blend-mode: overlay;
+    margin: 40px auto;
+    border-radius: 9px;
+    max-width: 100%;
+    box-shadow: 0 4px  8px rgba(0, 0, 0, 0.1);
+    background-attachment: fixed;
+    position: relative;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    margin-top: 0;
+  }
+  main h1{
+    font-size: 3rem;
+    color: white;
+    margin-bottom: 20px;
+  }
+  main h2{
+    font-size: 1.4rem;
+    line-height: 1.8;
+    color: #ffc107;
+  }
+
+  #p1 img{
+    float: left;
+    width: 350px;
+    height: auto;
+    margin-right: 20px;
+  }
+
+  #p2 img{
+    float: left;
+    margin-right: 20px;
+  }
+  
+  /* Academic Departments Styles */
+  
+  #academic-departments {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+     background-color: #f9f9f9;
+  }
+  
+  #academic-departments h1 {
+    margin-bottom: 0px;
+    margin-top: 10%;
+  }
+  #academic-departments details{
+    margin: 10px 0;
+    padding: 10px;
+    background-color: #dfe6df;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  #academi-departments summary {
+    font-weight: bold;
+  }
+  #academic-departments .card i {
+    font-size: 3rem;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+  
+  
+  #acadamic-departments p {
+    margin: 10px 0 0;
+    font-size: 14px;
+  }
+  .Lecturers-card {
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 50px;
+    text-align: justify;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 3fr));
+    justify-content: center;
+}
+    .Lecturers-card:hover {
+        transform: translateY(-10px);
+    }
+    
+    
+    .Lecturers-card h3 {
+        color: var(--primary-color);
+        margin-bottom: 1rem;
+    }
+    .Lecturers-card img {
+        position:relative;
+        max-width: 100%;
+    }
+    .programs-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+  }
+  
+
+  .section {
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--primary-color);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background: var(--background-color);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.contact-section {
+  background-color: var(--light-gray);
+}
+
+.contact-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.contact-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.contact-item i {
+  font-size: 1.5rem;
+  color: var(--secondary-color);
+  margin-right: 1rem;
+}
+.Links {
+ 
+ /* background: url("images 2/ajayi.JPG") no-repeat center center/cover;*/
+  /*background-color: #0A1172;*/
+  background-blend-mode: overlay;
+  color: black;
+    max-width: 100%;
+    min-height: 50%;
+    margin-bottom: 0px;
+    height: 100vh;
+}
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.footer-section h3 {
+  margin-bottom: 1rem;
+}
+
+.footer-section ul {
+  list-style: none;
+}
+
+.footer-section ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-section ul li a {
+  color: var(--white);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-section ul li a:hover {
+  color: var(--secondary-color);
+}
+
+.social-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-links a {
+  color: var(--white);
+  font-size: 1.5rem;
+  transition: color 0.3s;
+}
+
+.social-links a:hover {
+  color: var(--secondary-color);
+}
+  footer {
+
+    text-align: center;
+    padding: 10px;
+    background-color: #0A1172;
+    color: white;
+    margin-top: 0px;
+    height: 10vh;
+    
+  }
